@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Kumar Singh | Web and content</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef2f3;--ink:#132a33;--soft:#4a626b;--line:#b8c7cc;--mark:#8a5a00}
+@media(prefers-color-scheme:dark){:root{--bg:#10232b;--ink:#e8f0f2;--soft:#a9bec6;--line:#35525d;--mark:#f0b84a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 Verdana,sans-serif}
+main{max-width:46rem;margin:auto;padding:1.25rem}
+h1{font:700 clamp(2.4rem,11vw,4.5rem)/1.05 Georgia,serif;margin:2.5rem 0 1rem}
+h2{font:700 1.5rem Georgia,serif;border-top:1px solid var(--line);padding-top:1.5rem;margin-top:3rem}
+a{color:var(--mark)}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+p{max-width:36rem}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.5rem}
+.photos div,.photos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.photos div{border:2px dashed var(--line);display:grid;place-items:center;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#photos">Photos</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+<h1>Raj Kumar Singh</h1>
+<p>BCA graduate who builds web pages with HTML, CSS and JavaScript, writes about technology and makes videos.</p>
+
+<h2 id="photos">Photos I’ve taken</h2>
+<!-- Replace each box with: <img src="photo1.jpg" alt="Describe the photo"> -->
+<div class="photos"> <div><img src="rohitsingh9984(2).jpg" alt="sunset image"></div><div><img src="rohitsingh9984(1).jpg" alt="road between a green forest"></div><div><img src="rohitsingh9984(5).jpg" alt="squirrel eating paddy"</div>
+<div> <img src="rohitsingh9984(3).jpg" alt="multiple nilgai in a agricultural land"></div><div><img src="rohitsingh9984(4).jpg" alt="gulmohar tree flower"</div>
+</div>
+
+<h2 id="work">Writing and video</h2>
+<p><a href="https://jolly-entertainment.blogspot.com">Jolly Entertainment blog</a><br>Articles on technology, entertainment and current news.</p>
+<p><a href="https://youtube.com/jollyentertainment">YouTube channel</a><br>Videos on technology and innovation.</p>
+
+<h2>Skills</h2>
+<p>HTML, CSS, JavaScript, content writing, video creation and photography.</p>
+
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:rohitsingh9984@zohomail.in">rohitsingh9984@zohomail.in</a></p>
+</main>
+</body>
+</html>
